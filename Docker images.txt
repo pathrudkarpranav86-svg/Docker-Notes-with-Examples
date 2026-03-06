@@ -1,0 +1,33 @@
+--------------------------Docker important commands---------------
+
+docker pull image    # This command is used to pull images from the docker hub 
+
+docker images        # This command is used to check the images present
+ 
+docker inspect <image name>  # This command is used to check the informtion of the image
+
+docker run -dt <image name> # here -dt means detached terminal run container into background
+
+docker run -it <image name> --/bin/bash # here -it means interactive terminal this navigates into the container
+
+docker ps            # This command is used to check runnig container
+
+docker ps -a # This command is used to check running and stop container 
+
+docker stop <image name> # This command is used to stop container 
+
+docker exec -it  <container id > /bin/bash  # This command is used to inter already running container
+
+exit  # This command is used to exit the container and also it stops the container
+
+CTRLpq # This command is used to exit the container but it keeps the container running
+
+docker build -t <image name> .  #This command is used to run the docker file 
+
+docker logs <container id>  # This command is used to check the logs inside the container to check the problems 
+ 
+
+
+
+
+
